@@ -5,6 +5,7 @@ Repositori Tugas Akhir Program Studi Informatika, Fakultas Teknologi dan Desain,
 > **Judul Artikel:** Evaluasi Model Machine Learning dan Ensemble untuk Prediksi Permintaan Multi-SKU dengan Validasi Deret Waktu (*Evaluation of Machine Learning and Ensemble Models for Multi-SKU Demand Forecasting with Time-Series Validation*)
 >
 > **Penulis:** Sri Devi & Ida Nurhaida
+> 
 > **Publikasi:** *SISTEMASI: Jurnal Sistem Informasi*, Vol. 15, No. 11, 2026, hlm. 4878–4892 (ISSN: 2302-8149, e-ISSN: 2540-9719)
 
 ---

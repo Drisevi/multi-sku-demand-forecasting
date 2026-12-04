@@ -1,0 +1,32 @@
+{
+  "project": "Multi-SKU Demand Forecasting with Leakage-Free Time-Series Validation",
+  "authors": [
+    "Sri Devi",
+    "Ida Nurhaida"
+  ],
+  "random_seed": 42,
+  "data_schema": {
+    "sheet_name": "Rekap",
+    "required_columns": [
+      "Invoice No.",
+      "Invoice Date",
+      "Item Description",
+      "Quantity"
+    ]
+  },
+  "temporal_split": {
+    "effective_weeks": 137,
+    "train_weeks": 109,
+    "holdout_test_weeks": 28,
+    "cv_scheme": "5-Fold Rolling-Origin Cross-Validation (TimeSeriesSplit)"
+  },
+  "syntetos_boylan_thresholds": {
+    "ADI_threshold": 1.32,
+    "CV2_threshold": 0.49
+  },
+  "inventory_simulation": {
+    "service_level_target": 0.95,
+    "z_score": 1.65,
+    "lead_time_weeks": 2
+  }
+}

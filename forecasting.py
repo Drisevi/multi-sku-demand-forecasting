@@ -224,9 +224,9 @@ if __name__ == "__main__":
             st.write(f"### Hasil Evaluasi Operasional untuk: **{sku_target}**")
             
             col1, col2, col3 = st.columns(3)  # Bagi 3 kolom metrik
-            col1.metric(label="Std. Error Validasi (\u03C3e)", value=f"{inv_decision['Sigma_e_Val']:,.2f} unit".replace(',', '.'))
-            col2.metric(label="Rekomendasi Safety Stock", value=f"{inv_decision['Safety_Stock']:,.2f} unit".replace(',', '.'))
-            col3.metric(label="Reorder Point (ROP)", value=f"{inv_decision['Reorder_Point']:,.2f} unit".replace(',', '.'))
+            col1.metric(label="Std. Error Validasi (\u03C3e)", value=f"{inv_decision['Sigma_e_Val']:,.2f} unit".replace(",", "."))
+            col2.metric(label="Rekomendasi Safety Stock", value=f"{inv_decision['Safety_Stock']:,.2f} unit".replace(",", "."))
+            col3.metric(label="Reorder Point (ROP)", value=f"{inv_decision['Reorder_Point']:,.2f} unit".replace(",", "."))
             
             st.info(  # Info hasil CSL & stockout
                 f"**Simulasi Aliran Persediaan:** Estimasi model ini menghasilkan **Cycle Service Level (CSL)** "
